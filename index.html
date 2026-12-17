@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3d-open-world-adventure</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <div id="health-container">
+    <div id="health-label">HEALTH</div>
+    <div id="health-bar">
+      <div id="health-fill"></div>
+    </div>
+  </div>
+  <div id="stamina-container">
+    <div id="stamina-label">STAMINA</div>
+    <div id="stamina-bar">
+      <div id="stamina-fill"></div>
+    </div>
+  </div>
+  <div id="coin-container">
+    <div id="coin-counter">🪙 COINS: 0 / 10</div>
+  </div>
+  <div id="xp-container">
+    <div id="level-label">LEVEL 1</div>
+
+    <div id="xp-bar">
+      <div id="xp-fill"></div>
+    </div>
+
+    <div id="xp-text">XP: 0 / 100</div>
+  </div>
+
+  <!-- PLAYER INVENTORY -->
+
+  <div id="inventory-container" style="display: none;">
+    <div id="inventory-header">
+      <h2>PLAYER INVENTORY</h2>
+      <span>Press I to close</span>
+    </div>
+
+    <div class="inventory-section">
+      <h3>PLAYER STATUS</h3>
+      <p id="inventory-level">Level: 1</p>
+      <p id="inventory-xp">XP: 0 / 100</p>
+    </div>
+
+    <div class="inventory-section">
+      <h3>COLLECTED ITEMS</h3>
+      <div id="inventory-items" class="inventory-grid">
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
