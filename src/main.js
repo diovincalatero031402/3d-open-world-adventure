@@ -816,6 +816,23 @@ window.addEventListener('keydown', (event) => {
     updateInventory();
   }
 
+  // USE HEALTH POTION
+if (key === 'p' && !event.repeat && !isDead) {
+  if (healthPotionsInInventory > 0 && health < maxHealth) {
+    healthPotionsInInventory--;
+
+    health = Math.min(
+      health + potionHealAmount,
+      maxHealth
+    );
+
+    updateHealthBar();
+    updateInventory();
+
+    console.log('Health potion used! Health:', health);
+  }
+}
+
   switch (key) {
     case 'w':
       movement.forward = true;
